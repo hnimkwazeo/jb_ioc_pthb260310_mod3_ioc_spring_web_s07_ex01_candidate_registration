@@ -1,0 +1,19 @@
+### CREATED CANDIDATE
+POST localhost:8080/api/candidates
+Content-Type: application/json
+
+{
+    "fullName": "Nguyễn Quốc Tịnh",
+    "email": "qt1911@gmail.com",
+    "age": 21,
+    "yearsOfExperience": 2
+}
+
+### CREATED CANDIDATE FAIL
+POST localhost:8080/api/candidates
+Content-Type: application/json
+
+{
+  "age": 21,
+  "yearsOfExperience": 2
+}
